@@ -10,9 +10,3 @@ To check if a food product is certified organic, call GET https://world.openfood
 
 ## Ingredients
 To check if a food product contains palm oil, call GET https://world.openfoodfacts.org/api/v2/product/{barcode}.json and look at the `ingredients_analysis_tags` array in the response. If it contains "en:palm-oil", the product contains palm oil. If it contains "en:palm-oil-free", the product does not contain palm oil.
-
-## Nutrition
-To check a food product's Nutri-Score, call GET https://world.openfoodfacts.org/api/v2/product/{barcode}.json and look at the `nutrition_grades` field in the response. It contains a letter from A (best) to E (worst).
-
-## Processing
-To check a food product's level of processing, call GET https://world.openfoodfacts.org/api/v2/product/{barcode}.json and look at the `nova_group` field in the response. NOVA group 1 means unprocessed or minimally processed, 2 means processed culinary ingredients, 3 means processed food, and 4 means ultra-processed food.
